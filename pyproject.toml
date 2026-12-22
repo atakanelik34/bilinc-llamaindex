@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llama-index-memory-bilinc"
-version = "0.1.0"
+version = "0.1.1"
 description = "LlamaIndex memory block backed by Bilinc agent memory."
 readme = "README.md"
 license = "MIT"

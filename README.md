@@ -75,4 +75,4 @@ The tests replace the SDK transport with a fake and never reach the network.
 
 ## License
 
-MIT for this package. The `bilinc` SDK it depends on has its own license (BUSL-1.1).
+MIT for this package. The `bilinc` SDK it depends on is licensed under Apache-2.0 since version 2.7.5; versions 2.7.3 and 2.7.4 are under BUSL-1.1.
